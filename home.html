@@ -1,0 +1,211 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home Gallery</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Arial;
+            background-image:url('https://t3.ftcdn.net/jpg/03/11/13/72/360_F_311137270_CeBYSAbOjYk1Avl7Rdrp8FQVrAblEkoH.jpg');
+            background-size:cover;
+            background-attachment:fixed;
+        }
+
+        .header{
+            background:rgba(0,0,0,0.8);
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        .menu{
+            background:lab(60.44% 74.27 -26.44);
+            padding:15px;
+            text-align:center;
+        }
+
+        .menu a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        h2{
+            text-align:center;
+            color:white;
+            background:rgba(0,0,0,0.5);
+            padding:10px;
+        }
+
+        .gallery{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+            padding:30px;
+        }
+
+        .item{
+            background:white;
+            padding:15px;
+            border-radius:15px;
+            text-align:center;
+        }
+
+        .item img{
+            width:250px;
+            height:200px;
+            border-radius:15px;
+            border:4px solid black;
+            transition:0.5s;
+        }
+
+        .item img:hover{
+            transform:scale(1.1);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Home Online Gallery</h1>
+    </div>
+
+    <div class="menu">
+
+        <a href="home.html">Home</a>
+
+        <a href="facebook.html">Facebook</a>
+
+        <a href="instagram.html">Instagram</a>
+
+    </div>
+
+    <h2>Click Any Image To Open Big Screen</h2>
+
+    <div class="gallery">
+
+        <!-- IMAGE 1 -->
+        <div class="item">
+
+            <a href="https://media.gettyimages.com/id/162235407/photo/old-traditional-cottage-from-sweden.jpg?s=2048x2048&w=gi&k=20&c=g0MyIxZ-MXXPpOAZbze0Tgk5jGLLn3L4uIDpj7DHXMg="
+               target="_blank"
+               title="Old Home">
+
+                   <img src="https://media.gettyimages.com/id/168282388/photo/a-cottage-in-a-country-side-in-vermont-in-autumn.jpg?s=612x612&w=gi&k=20&c=DffExwTBRnoffuHXZeUY8D67Fyx5msdH4lTIrN8FS2M=" alt="Online errore"    width="250"
+
+                     height="200">                   
+
+            </a>
+
+            <h3>Home View</h3>
+
+        </div>
+
+        <!-- IMAGE 2 -->
+        <div class="item">
+
+            <a href="https://media.gettyimages.com/id/1173733640/photo/green-forest.jpg?s=612x612&w=gi&k=20&c=FmXun8eXi1BFmw39c2NjkIOVacZg4BnjcfRjNVgPYno="
+               target="_blank"
+               title="Open Forest Image">
+
+                 <img src="https://media.gettyimages.com/id/1306075353/photo/morning-fog-over-a-beautiful-lake-surrounded-by-pine-forest-stock-photo.jpg?s=612x612&w=0&k=20&c=PTH4TzIT6lpLgdHlw7knXEJL7TwmpQX8H5G4Y5nuLaA=" alt="Online error"
+                     alt="Forest Image"
+
+                     title="Beautiful Forest"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Forest</h3>
+
+        </div>
+
+        <!-- IMAGE 3 -->
+        <div class="item">
+
+            <a href="https://media.gettyimages.com/id/1341288649/photo/75mpix-panorama-of-beautiful-mount-ama-dablam-in-himalayas-nepal.jpg?s=612x612&w=0&k=20&c=0xb_bb-NBIxjiJL_kqY-o3dCjv2PmKFZfRjHcVEijDcw=1200"
+               target="_blank"
+               title="Open Mountain Image">
+
+                <img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?w=400"
+
+                     alt="Mountain Image"
+
+                     title="Mountain"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Mountain</h3>
+
+        </div>
+
+        <!-- IMAGE 4 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=1200"
+               target="_blank"
+               title="Open River Image">
+
+                <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=400"
+
+                     alt="River Image"
+
+                     title="River View"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>River</h3>
+
+        </div>
+
+        <!-- IMAGE 5 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200"
+               target="_blank"
+               title="Open Flower Image">
+
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=400"
+
+                     alt="Flower Image"
+
+                     title="Flower Garden"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Flowers</h3>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

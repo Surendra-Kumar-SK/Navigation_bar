@@ -1,0 +1,220 @@
+<!-- =========================
+        facebook.html
+========================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Facebook Gallery</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Arial;
+            background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200');
+            background-size:cover;
+            background-attachment:fixed;
+        }
+
+        .header{
+            background:rgba(0,0,0,0.7);
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        .menu{
+            background:#1877f2;
+            padding:15px;
+            text-align:center;
+        }
+
+        .menu a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        h2{
+            text-align:center;
+            color:white;
+            background:rgba(0,0,0,0.5);
+            padding:10px;
+        }
+
+        .gallery{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+            padding:30px;
+        }
+
+        .item{
+            background:white;
+            padding:15px;
+            border-radius:15px;
+            text-align:center;
+        }
+
+        .item img{
+            width:250px;
+            height:200px;
+            border-radius:15px;
+            border:4px solid black;
+            transition:0.5s;
+        }
+
+        .item img:hover{
+            transform:scale(1.1);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Facebook Online Gallery</h1>
+    </div>
+
+    <div class="menu">
+
+        <a href="home.html">Home</a>
+
+        <a href="facebook.html">Facebook</a>
+
+        <a href="instagram.html">Instagram</a>
+
+    </div>
+
+    <h2>Click Any Image To Open Big Screen</h2>
+
+    <div class="gallery">
+
+        <!-- IMAGE 1 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200"
+               target="_blank"
+               title="Open Mountain Image">
+
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400"
+
+                     alt="Mountain Image"
+
+                     title="Beautiful Mountain"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Mountain View</h3>
+
+        </div>
+
+        <!-- IMAGE 2 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200"
+               target="_blank"
+               title="Open Beach Image">
+
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400"
+
+                     alt="Beach Image"
+
+                     title="Beautiful Beach"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Beach</h3>
+
+        </div>
+
+        <!-- IMAGE 3 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?w=1200"
+               target="_blank"
+               title="Open Forest Image">
+
+                <img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?w=400"
+
+                     alt="Forest Image"
+
+                     title="Green Forest"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Forest</h3>
+
+        </div>
+
+        <!-- IMAGE 4 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=1200"
+               target="_blank"
+               title="Open River Image">
+
+                <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=400"
+
+                     alt="River Image"
+
+                     title="River View"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>River</h3>
+
+        </div>
+
+        <!-- IMAGE 5 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200"
+               target="_blank"
+               title="Open Flower Image">
+
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=400"
+
+                     alt="Flower Image"
+
+                     title="Flower Garden"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Flowers</h3>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

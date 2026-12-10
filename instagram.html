@@ -1,0 +1,215 @@
+<!-- =========================
+         insta.html
+========================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Instagram Gallery</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Arial;
+            background:linear-gradient(to right,purple,pink,orange);
+        }
+
+        .header{
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        .menu{
+            background:black;
+            text-align:center;
+            padding:15px;
+        }
+
+        .menu a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        h2{
+            text-align:center;
+            color:white;
+        }
+
+        .gallery{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+            padding:30px;
+        }
+
+        .item{
+            background:white;
+            padding:15px;
+            border-radius:15px;
+            text-align:center;
+        }
+
+        .item img{
+            width:250px;
+            height:200px;
+            border-radius:15px;
+            border:4px solid black;
+            transition:0.5s;
+        }
+
+        .item img:hover{
+            transform:scale(1.1);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Instagram Online Gallery</h1>
+    </div>
+
+    <div class="menu">
+
+        <a href="home.html">Home</a>
+
+        <a href="facebook.html">Facebook</a>
+
+        <a href="instagram.html">Instagram</a>
+
+    </div>
+
+    <h2>Instagram Photo Collection</h2>
+
+    <div class="gallery">
+
+        <!-- IMAGE 1 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=1200"
+               target="_blank"
+               title="Open Mobile Photo">
+
+                <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=400"
+
+                     alt="Mobile Image"
+
+                     title="Mobile play Photo"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Typing Photo</h3>
+
+        </div>
+
+        <!-- IMAGE 2 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200"
+               target="_blank"
+               title="Open Workspace">
+
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400"
+
+                     alt="Workspace Image"
+
+                     title="Laptop Workspace"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Workspace</h3>
+
+        </div>
+
+        <!-- IMAGE 3 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200"
+               target="_blank"
+               title="Open Coding Setup">
+
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400"
+
+                     alt="Coding Image"
+
+                     title="Coding Setup"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Coding Setup</h3>
+
+        </div>
+
+        <!-- IMAGE 4 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=1200"
+               target="_blank"
+               title="Open Nature Photo">
+
+                <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=400"
+
+                     alt="Nature Image"
+
+                     title="Nature View"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Nature</h3>
+
+        </div>
+
+        <!-- IMAGE 5 -->
+        <div class="item">
+
+            <a href="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=1200"
+               target="_blank"
+               title="Open Flower Photo">
+
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=400"
+
+                     alt="Flower Image"
+
+                     title="Flower Photo"
+
+                     width="250"
+
+                     height="200">
+
+            </a>
+
+            <h3>Flowers</h3>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
